@@ -12,16 +12,16 @@ int main(){
 
                         case 2: printf("enter two number");
 				scanf("%d%d",&num1,%num2);
-                                printf(\n Addition is : %d",num1+num2);
+                                printf(\n Addition is : %d",num1-num2);
 				break;
                        case 3: printf("enter two number");
 				scanf("%d%d",&num1,%num2);
-                                printf(\n Addition is : %d",num1+num2);
+                                printf(\n Addition is : %d",num1*num2);
 				break;
 
                       case 4: printf("enter two number");
 				scanf("%d%d",&num1,%num2);
-                                printf(\n Addition is : %d",num1+num2);
+                                printf(\n Addition is : %d",num1/num2);
 				break;
                       case 5: 	break;
                       default: printf("\nInvalid choice");
