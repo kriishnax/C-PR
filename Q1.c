@@ -1,0 +1,14 @@
+//find out sum of first 10 number
+
+
+#include<stdio.h>
+
+int main(){
+	int sum=0;
+	for(int i=0;i<=10;i++){
+		sum=sum+i;
+	
+		
+	}
+	printf("sum is %d",sum);
+}
